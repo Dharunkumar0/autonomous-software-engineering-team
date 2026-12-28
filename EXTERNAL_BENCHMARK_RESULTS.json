@@ -1,0 +1,362 @@
+{
+  "benchmark": "QuixBugs subset",
+  "revision": "4257f44b0ff1181dedaedee6a447e133219fcebf",
+  "url": "https://github.com/jkoppel/QuixBugs",
+  "preflight": [
+    {
+      "fixture": "find_first_in_sorted",
+      "total": 7,
+      "buggy_status": "fail",
+      "buggy_passed": 4,
+      "reference_status": "pass",
+      "reference_passed": 7,
+      "eligible": true,
+      "public_indices": [
+        0,
+        1,
+        2
+      ],
+      "heldout_indices": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "buggy_sha256": "59bdf7033f9b0f0f63aed032d18e89f30e333eee8689354b666d12ef4d7e3fda",
+      "testcases_sha256": "b6e25be7f93a704f1f474d5ad0cb0fc098839e8e81f2816b49bbbfbbb8babb23"
+    },
+    {
+      "fixture": "gcd",
+      "total": 6,
+      "buggy_status": "fail",
+      "buggy_passed": 1,
+      "reference_status": "pass",
+      "reference_passed": 6,
+      "eligible": true,
+      "public_indices": [
+        0,
+        1,
+        2
+      ],
+      "heldout_indices": [
+        3,
+        4,
+        5
+      ],
+      "buggy_sha256": "d68e155c2af40d787f617f03c596005edabee3d9e33626b9185d83650895636f",
+      "testcases_sha256": "2cf30dde4797a40218c50642f0f9414cbfd0b46982eaffea5fe24bfd08c977af"
+    },
+    {
+      "fixture": "get_factors",
+      "total": 11,
+      "buggy_status": "fail",
+      "buggy_passed": 1,
+      "reference_status": "pass",
+      "reference_passed": 11,
+      "eligible": true,
+      "public_indices": [
+        0,
+        1,
+        2
+      ],
+      "heldout_indices": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "buggy_sha256": "7eff7ef2adbb266142cf20e8fa64b05b16ec7e1536a20fa10f036091b1d3290d",
+      "testcases_sha256": "6f88a160ce1726131d629bb02f93aab47cd9f1aaa1d1a8bce6f03b45a176f9cc"
+    },
+    {
+      "fixture": "lis",
+      "total": 12,
+      "buggy_status": "fail",
+      "buggy_passed": 8,
+      "reference_status": "pass",
+      "reference_passed": 12,
+      "eligible": true,
+      "public_indices": [
+        0,
+        1,
+        8
+      ],
+      "heldout_indices": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11
+      ],
+      "buggy_sha256": "fe9e751f62674299be95f5026c30c778ec331eb449caaa9a13f6b2908e44a016",
+      "testcases_sha256": "10fbda3e11adc553a4d376d9c516005dcccdc670b7766c69d074942119bbfdbb"
+    },
+    {
+      "fixture": "max_sublist_sum",
+      "total": 6,
+      "buggy_status": "fail",
+      "buggy_passed": 2,
+      "reference_status": "pass",
+      "reference_passed": 6,
+      "eligible": true,
+      "public_indices": [
+        0,
+        1,
+        2
+      ],
+      "heldout_indices": [
+        3,
+        4,
+        5
+      ],
+      "buggy_sha256": "aab26d9f3984f177adcff110fe72de97e54c5f85ad476c38e49c949a873d85b5",
+      "testcases_sha256": "323cbdb26bbd16188336cd8c40087976c210f80faca5a49a3ea16bd10bd2d1b3"
+    },
+    {
+      "fixture": "quicksort",
+      "total": 13,
+      "buggy_status": "fail",
+      "buggy_passed": 12,
+      "reference_status": "pass",
+      "reference_passed": 13,
+      "eligible": true,
+      "public_indices": [
+        0,
+        1,
+        2
+      ],
+      "heldout_indices": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "buggy_sha256": "4bc023d77dcdaeaaf5b284a03eecf0f73765ff216efecadd1d5ed78382ac89a3",
+      "testcases_sha256": "d79e0a5239224930537d21f65dd7fac5819922922de8b4fc5dc354d30a0cbc9d"
+    }
+  ],
+  "model": "Qwen3-4B Q4_K_M (Apache-2.0)",
+  "model_sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+  "attempts": 2,
+  "protocol": "Both modes have identical per-file developer rounds and deterministic mutation budget. Team also has manager, QA, debugger, reviewer calls; not compute-matched. Heldout scored after candidate freeze.",
+  "rows": [
+    {
+      "fixture": "find_first_in_sorted",
+      "mode": "iterative_developer",
+      "public": "pass",
+      "heldout": "pass",
+      "heldout_passed": 4,
+      "heldout_total": 4,
+      "solved": true,
+      "model_calls": 2,
+      "mutation_trials": 1,
+      "public_runner_calls": 4,
+      "seconds": 24.11,
+      "patch_verified": true,
+      "report": "run-ae0680ac5b194499b8d38cdd53f55795"
+    },
+    {
+      "fixture": "find_first_in_sorted",
+      "mode": "team",
+      "public": "pass",
+      "heldout": "pass",
+      "heldout_passed": 4,
+      "heldout_total": 4,
+      "solved": true,
+      "model_calls": 6,
+      "mutation_trials": 1,
+      "public_runner_calls": 2,
+      "seconds": 24.11,
+      "patch_verified": true,
+      "report": "run-dd50e391af104f979cfecf5af353ea2c"
+    },
+    {
+      "fixture": "gcd",
+      "mode": "iterative_developer",
+      "public": "pass",
+      "heldout": "pass",
+      "heldout_passed": 3,
+      "heldout_total": 3,
+      "solved": true,
+      "model_calls": 1,
+      "mutation_trials": 0,
+      "public_runner_calls": 2,
+      "seconds": 5.89,
+      "patch_verified": true,
+      "report": "run-6518e0978b3344eaab0c7b88f124c95b"
+    },
+    {
+      "fixture": "gcd",
+      "mode": "team",
+      "public": "fail",
+      "heldout": "fail",
+      "heldout_passed": 2,
+      "heldout_total": 3,
+      "solved": false,
+      "model_calls": 5,
+      "mutation_trials": 15,
+      "public_runner_calls": 16,
+      "seconds": 35.2,
+      "patch_verified": true,
+      "report": "run-7e86bccfa6804a939aa6159d2c6d79c1"
+    },
+    {
+      "fixture": "get_factors",
+      "mode": "iterative_developer",
+      "public": "pass",
+      "heldout": "pass",
+      "heldout_passed": 8,
+      "heldout_total": 8,
+      "solved": true,
+      "model_calls": 1,
+      "mutation_trials": 0,
+      "public_runner_calls": 2,
+      "seconds": 19.36,
+      "patch_verified": true,
+      "report": "run-90972e35c2804fbab16315fe33d1e4dd"
+    },
+    {
+      "fixture": "get_factors",
+      "mode": "team",
+      "public": "pass",
+      "heldout": "pass",
+      "heldout_passed": 8,
+      "heldout_total": 8,
+      "solved": true,
+      "model_calls": 4,
+      "mutation_trials": 0,
+      "public_runner_calls": 2,
+      "seconds": 16.22,
+      "patch_verified": true,
+      "report": "run-65083891483947fea9cba633aa99087a"
+    },
+    {
+      "fixture": "lis",
+      "mode": "iterative_developer",
+      "public": "pass",
+      "heldout": "fail",
+      "heldout_passed": 7,
+      "heldout_total": 9,
+      "solved": false,
+      "model_calls": 2,
+      "mutation_trials": 7,
+      "public_runner_calls": 8,
+      "seconds": 20.25,
+      "patch_verified": true,
+      "report": "run-ac92fa86a4ab4b93a5ec64a7e33eb341"
+    },
+    {
+      "fixture": "lis",
+      "mode": "team",
+      "public": "pass",
+      "heldout": "fail",
+      "heldout_passed": 7,
+      "heldout_total": 9,
+      "solved": false,
+      "model_calls": 6,
+      "mutation_trials": 7,
+      "public_runner_calls": 8,
+      "seconds": 39.31,
+      "patch_verified": true,
+      "report": "run-8f44040a77dc4f66a4b036f091d03026"
+    },
+    {
+      "fixture": "max_sublist_sum",
+      "mode": "iterative_developer",
+      "public": "pass",
+      "heldout": "pass",
+      "heldout_passed": 3,
+      "heldout_total": 3,
+      "solved": true,
+      "model_calls": 1,
+      "mutation_trials": 0,
+      "public_runner_calls": 2,
+      "seconds": 7.39,
+      "patch_verified": true,
+      "report": "run-81ecb3d7b0654849b7edc8102fb607ba"
+    },
+    {
+      "fixture": "max_sublist_sum",
+      "mode": "team",
+      "public": "pass",
+      "heldout": "pass",
+      "heldout_passed": 3,
+      "heldout_total": 3,
+      "solved": true,
+      "model_calls": 4,
+      "mutation_trials": 0,
+      "public_runner_calls": 2,
+      "seconds": 14.3,
+      "patch_verified": true,
+      "report": "run-3d06f2fc3046448bb762e5f65fbad7d1"
+    },
+    {
+      "fixture": "quicksort",
+      "mode": "iterative_developer",
+      "public": "pass",
+      "heldout": "pass",
+      "heldout_passed": 10,
+      "heldout_total": 10,
+      "solved": true,
+      "model_calls": 2,
+      "mutation_trials": 11,
+      "public_runner_calls": 12,
+      "seconds": 24.19,
+      "patch_verified": true,
+      "report": "run-778e59dc63234aaeb37ecb781d22972e"
+    },
+    {
+      "fixture": "quicksort",
+      "mode": "team",
+      "public": "pass",
+      "heldout": "pass",
+      "heldout_passed": 10,
+      "heldout_total": 10,
+      "solved": true,
+      "model_calls": 6,
+      "mutation_trials": 11,
+      "public_runner_calls": 12,
+      "seconds": 73.33,
+      "patch_verified": true,
+      "report": "run-abf8947616ff48eea5e490eaf1172ee7"
+    }
+  ],
+  "complete": true,
+  "aggregates": {
+    "iterative_developer": {
+      "fully_solved": 5,
+      "tasks": 6,
+      "heldout_passed": 35,
+      "heldout_total": 37,
+      "model_calls": 9,
+      "runner_calls": 30,
+      "observed_seconds": 101.19
+    },
+    "team": {
+      "fully_solved": 4,
+      "tasks": 6,
+      "heldout_passed": 34,
+      "heldout_total": 37,
+      "model_calls": 31,
+      "runner_calls": 42,
+      "observed_seconds": 202.47
+    }
+  },
+  "source_hashes_verified_at_benchmark_completion": true,
+  "recommended_workflow": "iterative_developer",
+  "reason": "Higher success with fewer model calls on this six-task subset; preserve team mode for experiments."
+}
