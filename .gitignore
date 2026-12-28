@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+runs/
+benchmark_summary_*.json
+*.gguf
+.env
+repo_runs/
+repo_examples/
+repo_model_preference.json
+external_benchmarks/
